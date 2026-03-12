@@ -1,4 +1,4 @@
-package test01;
+package test02;
 
 import javax.swing.*;
 import java.awt.event.KeyAdapter;
@@ -57,6 +57,14 @@ public class BubbleFrame extends JFrame {
 
             @Override
             public void keyReleased(KeyEvent e) {
+                switch (e.getKeyCode()) {
+                    case KeyEvent.VK_LEFT:
+                        player.setLeft(false);
+                        break;
+                    case KeyEvent.VK_RIGHT:
+                        player.setRight(false);
+                        break;
+                }
 
             }
         });

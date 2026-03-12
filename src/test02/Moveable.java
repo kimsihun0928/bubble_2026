@@ -1,4 +1,4 @@
-package test01;
+package test02;
 
 public interface Moveable {
     // public abstract void left(); 동일
