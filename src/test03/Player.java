@@ -179,7 +179,7 @@ public class Player extends JLabel implements Moveable {
     @Override
     public void up() {
         // 점프 기능을 어떻게 구현할까
-        if (up) {
+        if (up || down) {
             return;
         }
         up = true;
