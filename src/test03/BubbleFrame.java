@@ -22,7 +22,7 @@ public class BubbleFrame extends JFrame {
         setSize(1000, 640);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
 
-        backgroundMap = new JLabel(new ImageIcon("img/backgroundMapService.png"));
+        backgroundMap = new JLabel(new ImageIcon("img/backgroundMap.png"));
         setContentPane(backgroundMap);
 
         player = new Player();
@@ -49,13 +49,13 @@ public class BubbleFrame extends JFrame {
                         // 이동 중이 아니고 AND 벽에 충돌하지 않은 상태일때만 left() 호출가능
                         if (player.isLeft() == false && player.isLeftWallCrash() == false) {
                             player.left();
-                            break;
                         }
+                            break;
                     case KeyEvent.VK_RIGHT:
                         if (player.isRight() == false && player.isRightWallCrash() == false) {
                             player.right();
-                            break;
                         }
+                            break;
                     case KeyEvent.VK_UP:
                         player.up();
                         break;
@@ -73,8 +73,8 @@ public class BubbleFrame extends JFrame {
                         player.setRight(false);
                         break;
                 }
-
             }
+
         });
     }
 
